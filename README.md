@@ -8,7 +8,7 @@
 - 🌱 Data Scientist
 - 💞️ I’m looking to collaborate on Projects that I'm interested.
 - 👨‍💻 **[My Portfolio](https://sangethmathewjohn.github.io/Profile)**
-- 📫 Mail me **sangeethmathewjohn@gmail.com**
+- 📫 Mail me **sangeeth.codelab@gmail.com**
 
 <!---
 sangethmathewjohn/sangethmathewjohn is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
